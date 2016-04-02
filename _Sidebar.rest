@@ -5,3 +5,5 @@
 `CIME Developer's Guide <https://github.com/ESMCI/cime/wiki/CIME-Developers-Guide>`_
 
 `Managing CIME externals <https://github.com/ESMCI/cime/wiki/Managing-externals-included-in-CIME>`_
+
+`Editing this Wiki <https://github.com/ESMCI/cime/wiki/Editing-this-Wiki>`_
