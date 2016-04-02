@@ -3,18 +3,6 @@ CIME User's Guide
 
 Contents:
 
-.. toctree::
-   :maxdepth: 2
-
-   CUG_Introduction
-   CUG_Download.rest
-   CUG_Use.rest
-
-
-Indices and tables
-==================
-
-* :ref:`genindex`
-* :ref:`modindex`
-* :ref:`search`
-
+`Introduction <CUG_Introduction.rest>`_
+`Obtaining CIME <CUG_Download.rest>`_
+`Using CIME <CUG_Use.rest>`_
