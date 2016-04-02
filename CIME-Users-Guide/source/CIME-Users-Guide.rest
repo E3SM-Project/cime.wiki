@@ -6,9 +6,9 @@ Contents:
 .. toctree::
    :maxdepth: 2
 
-   Introduction.rest
-   Download.rest
-   Use.rest
+   CUG_Introduction.rest
+   CUG_Download.rest
+   CUG_Use.rest
 
 
 Indices and tables
