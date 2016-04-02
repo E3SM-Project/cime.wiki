@@ -3,8 +3,8 @@ CIME User's Guide
 
 Contents:
 
-`Introduction <CIME-Users-Guide/source/CUG_Introduction.rest>`_
+`Introduction <CUG_Introduction>`_
 
-`Obtaining CIME <source/CUG_Download.rest>`_
+`Obtaining CIME <CUG_Download>`_
 
-`Using CIME <CUG_Use.rest>`_
+`Using CIME <CUG_Use>`_
