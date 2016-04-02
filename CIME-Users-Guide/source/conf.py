@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 #
-# CIME-Users-Guide documentation build configuration file, created by
-# sphinx-quickstart on Thu Mar 31 19:49:15 2016.
+# CIME User's Guide documentation build configuration file, created by
+# sphinx-quickstart on Fri Apr  1 21:18:20 2016.
 #
 # This file is execfile()d with the current directory set to its
 # containing dir.
@@ -45,7 +45,7 @@ templates_path = ['_templates']
 # The suffix(es) of source filenames.
 # You can specify multiple suffix as a list of string:
 # source_suffix = ['.rst', '.md']
-source_suffix = '.rst'
+source_suffix = '.rest'
 
 # The encoding of source files.
 #source_encoding = 'utf-8-sig'
@@ -54,9 +54,9 @@ source_suffix = '.rst'
 master_doc = 'CIME-Users-Guide'
 
 # General information about the project.
-project = u'CIME-Users-Guide'
-copyright = u'2016, \'CESM Software Engineering Group\''
-author = u'\'CESM Software Engineering Group\''
+project = u'CIME User\'s Guide'
+copyright = u'2016, Rob Jacob'
+author = u'Rob Jacob'
 
 # The version info for the project you're documenting, acts as replacement for
 # |version| and |release|, also used in various other places throughout the
@@ -208,7 +208,7 @@ html_static_path = ['_static']
 #html_search_scorer = 'scorer.js'
 
 # Output file base name for HTML help builder.
-htmlhelp_basename = 'CIME-Users-Guidedoc'
+htmlhelp_basename = 'CIMEUsersGuidedoc'
 
 # -- Options for LaTeX output ---------------------------------------------
 
@@ -230,8 +230,8 @@ latex_elements = {
 # (source start file, target name, title,
 #  author, documentclass [howto, manual, or own class]).
 latex_documents = [
-    (master_doc, 'CIME-Users-Guide.tex', u'CIME-Users-Guide Documentation',
-     u'\'CESM Software Engineering Group\'', 'manual'),
+    (master_doc, 'CIMEUsersGuide.tex', u'CIME User\'s Guide Documentation',
+     u'Rob Jacob', 'manual'),
 ]
 
 # The name of an image file (relative to this directory) to place at the top of
@@ -260,7 +260,7 @@ latex_documents = [
 # One entry per manual page. List of tuples
 # (source start file, name, description, authors, manual section).
 man_pages = [
-    (master_doc, 'cime-users-guide', u'CIME-Users-Guide Documentation',
+    (master_doc, 'cimeusersguide', u'CIME User\'s Guide Documentation',
      [author], 1)
 ]
 
@@ -274,8 +274,8 @@ man_pages = [
 # (source start file, target name, title, author,
 #  dir menu entry, description, category)
 texinfo_documents = [
-    (master_doc, 'CIME-Users-Guide', u'CIME-Users-Guide Documentation',
-     author, 'CIME-Users-Guide', 'One line description of project.',
+    (master_doc, 'CIMEUsersGuide', u'CIME User\'s Guide Documentation',
+     author, 'CIMEUsersGuide', 'One line description of project.',
      'Miscellaneous'),
 ]
 
