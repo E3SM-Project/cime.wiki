@@ -4,5 +4,7 @@ CIME User's Guide
 Contents:
 
 `Introduction <CUG_Introduction.rest>`_
+
 `Obtaining CIME <CUG_Download.rest>`_
+
 `Using CIME <CUG_Use.rest>`_
