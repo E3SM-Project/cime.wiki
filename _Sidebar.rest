@@ -1,0 +1,7 @@
+`Home <https://github.com/ESMCI/cime/wiki>`_
+
+`CIME User's Guide <https://github.com/ESMCI/cime/wiki/CIME-Users-Guide>`_
+
+`CIME Developer's Guide <https://github.com/ESMCI/cime/wiki/CIME-Developers-Guide>`_
+
+`Managing CIME externals <https://github.com/ESMCI/cime/wiki/Managing-externals-included-in-CIME>`_
