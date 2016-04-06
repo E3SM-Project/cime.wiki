@@ -17,8 +17,8 @@ cd to utils/python/tests
 
 **Recommended**
 
-# Run "pylint --disable C" on any modified python files.
-# Cd to cime/scripts
+1. Run "pylint --disable C" on any modified python files.
+2. Cd to cime/scripts
 
 ::
 
