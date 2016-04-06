@@ -9,18 +9,14 @@ Python
 ----------------
 **Required**
 
-cd to utils/python/tests
+cd to utils/python/tests ::
 
-::
-
-> ./scripts_regression_tests --fast   (skips building/running X and A case tests).
+   > ./scripts_regression_tests --fast   (skips building/running X and A case tests).
 
 **Recommended**
 
 1. Run "pylint --disable C" on any modified python files.
-2. Cd to cime/scripts
-
-::
+2. Cd to cime/scripts ::
 
    ./create_test cime_developer   (runs the X and A case tests)
 
