@@ -1,6 +1,10 @@
-h1. Testing
+========
+Testing
+========
 Before making a Pull Request to the ESCMI/CIME github, test your changes:
-h2. Python
+----------------
+Python
+----------------
 h3. Required
 cd to utils/python/tests
 > ./scripts_regression_tests --fast   (skips building/running X and A case tests).
