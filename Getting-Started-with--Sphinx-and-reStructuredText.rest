@@ -1,0 +1,10 @@
+reStructuredText is a markup language, like HTML, markdown or latex. Sphinx is a tool for publishing reStructuredText documents in other formats such as HTML and PDF.
+
+Here are some resources for learning markup with reStructuredText and using Sphinx.
+
+* `reStructuredText Primer <http://www.sphinx-doc.org/en/stable/rest.html>`_
+* `ReST Syntax <https://wiki.typo3.org/ReST_Syntax>`_
+* `Sphinx (including how to get Sphinx) <http://www.sphinx-doc.org/en/stable/>`_
+
+For Mac users with Macports (CGD folks, IS will install it for you if you don't already have it), I recommend: ::
+% sudo port install py27-sphinx
