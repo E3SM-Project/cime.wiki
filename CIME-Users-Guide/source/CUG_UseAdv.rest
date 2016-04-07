@@ -1,4 +1,12 @@
 Advanced CIME
 ------------------------------------------------
 
-CIME is a great tool to use so you should use it.
+::
+
+   To add to this section.
+   Adding a new compset
+   adding a new grid
+   adding a new machine
+   adding new defaults for compilers, pe layouts.
+
+
