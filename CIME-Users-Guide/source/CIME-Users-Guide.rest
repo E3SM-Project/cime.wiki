@@ -7,4 +7,6 @@ Contents:
 
 `Obtaining CIME <CUG_Download>`_
 
-`Using CIME <CUG_Use>`_
+`Using CIME - Basic <CUG_Use>`_
+
+`Using CIME - Advanced <CUG_UseAdv>`_
