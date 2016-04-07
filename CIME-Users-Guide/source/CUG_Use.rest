@@ -1,4 +1,9 @@
-Using CIME
+Basic CIME
+===========
+
+Introduction
 ------------------------------------------------
 
-CIME is a great tool to use so you should use it.
+This guide instructs both novice on building and running an Earth System Model with CIME. If you are a new user, we recommend that the introductory sections be read before moving onto other sections or the Quick Start procedure. This document is written so that, as much as possible, individual sections stand on their own and the user's guide can be scanned and sections read in a relatively ad hoc order.
+
+
