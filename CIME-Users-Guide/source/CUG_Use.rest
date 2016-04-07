@@ -4,7 +4,7 @@ Basic CIME
 Introduction
 ------------------------------------------------
 
-This guide instructs both novice on building and running an Earth System Model with CIME. If you are a new user, we recommend that the introductory sections be read before moving onto other sections or the Quick Start procedure. This document is written so that, as much as possible, individual sections stand on their own and the user's guide can be scanned and sections read in a relatively ad hoc order.
+This guide instruct novice users on building and running an Earth System Model with CIME. If you are a new user, we recommend that the introductory sections be read before moving onto other sections or the Quick Start procedure. This document is written so that, as much as possible, individual sections stand on their own and the user's guide can be scanned and sections read in a relatively ad hoc order.
 
 Creating and Setting up a Case
 -------------------------------
@@ -31,4 +31,16 @@ Following is a simple example of using create_newcase: In what follows, $CIMEROO
      -res ne30np4_gx1v6 \
      -mach yellowstone
 
-Note that
+Explanation of arguments:
+
+case
+   The location of what will be the ``$CASEROOT`` which is where all your work to configure and build cases will occur.
+
+compset
+   An alias for the set of components you wish to run.  Allowable options will depend on the model using CIME.
+
+res
+   An alias for the resolutions of the components in the compset.  Allowable options will depend on the model using CIME
+
+mach
+   Name of the machine on which you wish to build and run the model.  Allowable options will depend on the model using CIME.
