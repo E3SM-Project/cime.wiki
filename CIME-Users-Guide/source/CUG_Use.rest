@@ -1,6 +1,16 @@
 Basic CIME
 ===========
 
+::
+
+   To add to this section
+   basic create_newcase use
+   what a user can do inside $CASEROOT to change characteristics of runs or make new runs.  
+   All the tools inside $CASEROOT.
+   create_clone (?)
+   changing pes.
+   
+
 Introduction
 ------------------------------------------------
 
