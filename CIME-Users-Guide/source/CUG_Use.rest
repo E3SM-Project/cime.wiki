@@ -6,4 +6,29 @@ Introduction
 
 This guide instructs both novice on building and running an Earth System Model with CIME. If you are a new user, we recommend that the introductory sections be read before moving onto other sections or the Quick Start procedure. This document is written so that, as much as possible, individual sections stand on their own and the user's guide can be scanned and sections read in a relatively ad hoc order.
 
+Creating and Setting up a Case
+-------------------------------
 
+CIME supports out of the box component sets, model grids and hardware platforms. Component sets (usually referred to as compsets) define both the specific model components that will be used in a given CIME configuration, and any component-specific namelist or configuration settings that are specific to this configuration. Both compsets and models grids are now associated with three names: a new longname, a short name and an alias name.
+
+There are 4 basic steps that are executed by the user on the command line to configure, build and run a case with CIME:
+
+1. create_newcase
+2. cime.setup
+3. cime.build
+4. cime.submit
+
+create_newcase
+----------------
+
+create_newcase supports many arguments but the required ones are -case, -mach, -compset and -res.
+
+Following is a simple example of using create_newcase: In what follows, $CIMEROOT is the full pathname of the root directory of CIME which will typically be one level below the root of the CIME-enabled model. ::
+
+  > cd $CIMEROOT/scripts 
+  > create_newcase -case ~/example1 \ 
+     -compset B_1850_CAM5_CN \ 
+     -res ne30np4_gx1v6 \
+     -mach yellowstone
+
+Note that
