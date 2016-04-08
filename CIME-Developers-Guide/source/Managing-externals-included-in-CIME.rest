@@ -13,9 +13,9 @@ Some Terminology
 
 <external_branchname> refers to local branch created with git subtree split. In preparation for merging with an upstream repository.
 
-***
 
-## Insert new external subtree into CIME (one-time setup)
+Insert new external subtree into CIME (one-time setup)
+------------------------------------------------------
 
 This workflow should only be used if CIME decides to adopt code from a new external. The resulting subtree will be a new subdirectory within CIME. This will typically be done once to be followed by the 'Merge Changes' workflow below.
 
@@ -25,7 +25,8 @@ This workflow should only be used if CIME decides to adopt code from a new exter
 4.  Commit the change (git commit).
 5. Test and submit a pull request as defined in the development practices page.
 
-## Replace original (unmodified) CIME code with external subtree (one-time setup)
+Replace original (unmodified) CIME code with external subtree (one-time setup)
+------------------------------------------------------------------------------
 
 This workflow should only be used if original (v0.0) CIME code is being replaced with code from an external. This will typically be done once to be followed by the 'Merge Changes' workflow below.
 
@@ -37,7 +38,8 @@ This workflow should only be used if original (v0.0) CIME code is being replaced
 1. Commit the change (git commit).
 1. Test and submit a pull request as defined in the development practices page.
 
-## Merge changes from external into CIME subtree (typical workflow)
+Merge changes from external into CIME subtree (typical workflow)
+-----------------------------------------------------------------
 
 This workflow may be used repeatedly anytime new work is to be moved from an external into an CIME subtree.
 
@@ -47,7 +49,8 @@ This workflow may be used repeatedly anytime new work is to be moved from an ext
     Commit the change (git commit).
     Test and submit a pull request as defined in the development practices page.
 
-## Split changes from an CIME subtree for merging with an external repo
+Split changes from an CIME subtree for merging with an external repo
+-----------------------------------------------------------------
 
 This workflow is to be used any time changes to an CIME subtree should be shared with the source external repository. For example, consider a bug fix made in the CIME MCT code. This workflow would allow contributing that fix upstream to MCT. Note that this workflow should not be used for the case where the CIME subdirectory was not brought into CIME as a subtree. That workflow is beyond the scope of this document.
 

@@ -1,0 +1,13 @@
+CIME Developer's Guide
+============================================
+
+Contents:
+
+`Introduction <Developers-Introduction>`_
+
+`Testing <Testing>`_
+
+`Managing externals included in CIME <Managing-externals-included-in-CIME>`_
+
+
+
