@@ -24,9 +24,9 @@ CIME supports out of the box component sets, model grids and hardware platforms.
 There are 4 basic steps that are executed by the user on the command line to configure, build and run a case with CIME:
 
 1. create_newcase
-2. cime.setup
-3. cime.build
-4. cime.submit
+2. case.setup
+3. case.build
+4. case.submit
 
 create_newcase
 ----------------
@@ -36,10 +36,8 @@ create_newcase supports many arguments but the required ones are -case, -mach, -
 Following is a simple example of using create_newcase: In what follows, $CIMEROOT is the full pathname of the root directory of CIME which will typically be one level below the root of the CIME-enabled model. ::
 
   > cd $CIMEROOT/scripts 
-  > create_newcase -case ~/example1 \ 
-     -compset B_1850_CAM5_CN \ 
-     -res ne30np4_gx1v6 \
-     -mach yellowstone
+  > create_newcase -case ~/example1 -compset B_1850_CAM5_CN \ 
+     -res ne30np4_gx1v6 -mach yellowstone
 
 Explanation of arguments:
 
