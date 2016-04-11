@@ -3,13 +3,17 @@ Basic CIME
 
 ::
 
-   To add to this section
-   basic create_newcase use
-   what a user can do inside $CASEROOT to change characteristics of runs or make new runs.  
-   All the tools inside $CASEROOT.
-   create_clone (?)
-   changing pes.
-   
+   To add to this section:
+   1. setting CIME enabled model system via the environment variable CIME_MODEL 
+   2. what is a model compset? - definition of long compset name
+      what is a model resolution? - definition of long grid name
+      using manage case to determine possible resolutions, machines
+   3. basic create_newcase use (including , etc)
+   4. $CASEROOT - 
+      what a user can do inside $CASEROOT to change characteristics of runs or make new runs.  
+      how to change the pe layout
+      All the tools inside $CASEROOT.
+   5. create_clone (?)
 
 Introduction
 ------------------------------------------------
