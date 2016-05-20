@@ -27,8 +27,9 @@ CIME runs on UNIX-like operating systems.  CIME requires some software be availa
 
 * python 2.7+
 * perl 5.10+
-* netcdf 4.3.3.1+
+* netcdf 4.3.3.1+ (both Fortran and C interfaces)
 * c and fortran compilers
+* MPI library
 * gnu make
 * cmake
 
