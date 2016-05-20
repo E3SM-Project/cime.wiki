@@ -20,6 +20,29 @@ Introduction
 
 This guide instruct novice users on building and running an Earth System Model with CIME. If you are a new user, we recommend that the introductory sections be read before moving onto other sections or the Quick Start procedure. This document is written so that, as much as possible, individual sections stand on their own and the user's guide can be scanned and sections read in a relatively ad hoc order.
 
+Prerequisites
+---------------
+
+CIME runs on UNIX-like operating systems.  CIME requires some software be available on the system:
+
+* python 2.7+
+* perl 5.10+
+* netcdf 4.3.3.1+
+* c and fortran compilers
+* gnu make
+* cmake
+
+
+Before you can run any cime script the CIME_MODEL needs to be set.   It can be in an environment variable or
+it can be set in the users ~/.cime/config file.  The variable PROJECT is also required on many HPC systems. 
+Here is an example of a basic .cime/config file defining CIME_MODEL and PROJECT:
+::
+
+  [main]
+  CIME_MODEL=cesm
+  PROJECT=Pxxxx
+
+
 Creating and Setting up a Case
 -------------------------------
 
