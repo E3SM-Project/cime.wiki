@@ -6,7 +6,11 @@ Before making a Pull Request to the ESCMI/CIME github, test your changes.
 ----------------
 Python
 ----------------
+CIME uses doctest for unit testing and unittest for regression tests.
+
 **Required**
+
+Run the regression test suite.
 
 cd to utils/python/tests ::
 
@@ -17,7 +21,7 @@ cd to utils/python/tests ::
 1. Run "pylint --disable C" on any modified python files.
 2. Cd to cime/scripts ::
 
-   ./create_test cime_developer   (runs the X and A case tests)
+   ./create_test cime_developer   (runs the X and A case system tests)
 
 ------------
 Fortran
