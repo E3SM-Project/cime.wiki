@@ -72,7 +72,7 @@ case
    The location of what will be the ``$CASEROOT`` which is where all your work to configure and build cases will occur.
 
 compset
-   An alias for the set of components you wish to run.  Allowable options will depend on the model using CIME.
+   The component set of you wish to run.  Allowable options will depend on the model using CIME.
 
 res
-   An alias for the resolutions of the components in the compset.  Allowable options will depend on the model using CIME
+   The resolutions of the components in the compset.  Allowable options will depend on the model using CIME
