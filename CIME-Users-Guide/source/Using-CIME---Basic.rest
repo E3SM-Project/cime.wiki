@@ -64,7 +64,7 @@ create_newcase supports many arguments but the required ones are -case, -mach, -
 Following is a simple example of using create_newcase: In what follows, $CIMEROOT is the full pathname of the root directory of CIME which will typically be one level below the root of the CIME-enabled model. ::
 
   > cd $CIMEROOT/scripts 
-  > create_newcase -case ~/example1 -compset B_1850 -res ne30np4_gx1v6 -mach yellowstone
+  > create_newcase -case ~/example1 -compset B_1850 -res ne30np4_gx1v6
 
 Explanation of arguments:
 
@@ -76,6 +76,3 @@ compset
 
 res
    An alias for the resolutions of the components in the compset.  Allowable options will depend on the model using CIME
-
-mach
-   Name of the machine on which you wish to build and run the model.  Allowable options will depend on the model using CIME.
