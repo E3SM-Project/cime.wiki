@@ -59,12 +59,12 @@ There are 4 basic steps that are executed by the user on the command line to con
 create_newcase
 ----------------
 
-create_newcase supports many arguments but the required ones are -case, -mach, -compset and -res.
+create_newcase supports many arguments but the required ones are --case, --compset and --res.
 
 Following is a simple example of using create_newcase: In what follows, $CIMEROOT is the full pathname of the root directory of CIME which will typically be one level below the root of the CIME-enabled model. ::
 
   > cd $CIMEROOT/scripts 
-  > create_newcase -case ~/example1 -compset B_1850 -res ne30np4_gx1v6
+  > create_newcase --case ~/example1 --compset B_1850 --res ne30np4_gx1v6
 
 Explanation of arguments:
 
