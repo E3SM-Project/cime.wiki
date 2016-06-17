@@ -1,3 +1,3 @@
 CIME is controlled by several XML-format configuration files.
 
-config_machines.xml
+`config_machines.xml <config-machines>`_
