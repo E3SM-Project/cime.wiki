@@ -1,2 +1,0 @@
-All information about the software available on a machine and how to set up the
-environment for a CIME-based model is in cime/cime_config/<model>/machines/config_machines.xml
