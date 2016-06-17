@@ -1,4 +1,4 @@
-* Wiki pages can be edited either on the github wiki page or via a cloned repository
+* Wiki pages can be edited either on the github wiki page or via a cloned repository   https://github.com/ESMCI/cime.wiki.git
 * New pages created via wiki editor will be in the top level but can be moved to a subdirectory using "git mv" in the cloned repository
 * Note that if you change the name of a file in a subdir using the wiki editor, the new file will also be in the top level directory.
 * Pages should be named with dashes between words.  The page name will be rendered without dashes.
