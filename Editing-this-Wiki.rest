@@ -4,7 +4,6 @@
 * Pages should be named with dashes between words.  The page name will be rendered without dashes.
 * If adding a new page which should be at the top level, add it to the sidebar
 * For User or Developer documenation:  
-  
-   * When creating a new page, be sure to select `reStructuredText` from the `Edit mode:` dropdown
-   * When creating a new page with a text editor in a clone of the repo, use the `.rest` file suffix
-   * To learn more about using reStructuredText and Sphinx, see the `Getting Started <https://github.com/ESMCI/cime/wiki/Getting-Started-with--Sphinx-and-reStructuredText>`_ page.
+  * When creating a new page, be sure to select `reStructuredText` from the `Edit mode:` dropdown
+  * When creating a new page with a text editor in a clone of the repo, use the `.rest` file suffix
+  * To learn more about using reStructuredText and Sphinx, see the `Getting Started <https://github.com/ESMCI/cime/wiki/Getting-Started-with--Sphinx-and-reStructuredText>`_ page.
