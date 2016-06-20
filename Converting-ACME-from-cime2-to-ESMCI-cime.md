@@ -8,7 +8,7 @@ This is on the general ESMCI wiki so everyone can review and spot potential prob
 
 1. Freeze development in ESMCI/cime as much as possible (will still need pe-layout updates for ongoing v1 work).
 
-1. Verify that cime_config/acme/machines/config_grids.xml has needed low-res grids for testing ACME cases (ne30_ne30 nad ne30_
+1. Verify that cime_config/acme/machines/config_grids.xml has needed low-res grids for testing ACME cases (ne30_ne30 and ne30_oEC30
 
 1. Edit cime_config/acme/machines/config_files.xml to use one file for the active components for COMPSETS_SPEC_FILE, PES_SPEC_FILE, TEST_MODS_DIR.
 
