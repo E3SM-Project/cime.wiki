@@ -11,3 +11,5 @@ This also has other pages relevant to CIME development.
 Contents are in the sidebar ->
 
 See [Editing this WIki](Editing-this-Wiki)
+
+Latest CIME test results:  http://my.cdash.org/index.php?project=CIME
