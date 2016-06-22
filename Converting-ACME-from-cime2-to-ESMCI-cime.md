@@ -14,7 +14,7 @@ This is on the general ESMCI wiki so everyone can review and spot potential prob
 
 1. In each active component, "git mv" the currently unused "cimetest" directory to "cime_config".
     1.  In the new cime_config, create a directory called "testdefs"
-    1.  git mv the existing teslist_<model>.xml and "testmods_dirs" to the "testdefs" subdir.
+    1.  git mv the existing teslist_ _model_.xml and "testmods_dirs" to the "testdefs" subdir.
     1.  Seed the brand new config_component.xml with a version from cesm1.5
     1.  Issue a PR for the above for each model.
 
