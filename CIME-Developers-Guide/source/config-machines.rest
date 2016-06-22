@@ -106,7 +106,7 @@ Module System
 
 Definition of the system used to set the software environment. Depending on compiler and/or MPI library versions different software modules have to be loaded or removed. 
 
-Element: *<module_system type=”MODULE_SYSTEM_TYPE”></module_syste>*
+<module_system type=”MODULE_SYSTEM_TYPE”></module_system>
  Known values for MODULE_SYSTEM_TYPE are “module” , “soft”
 
 The module_system element has following subelements:
@@ -117,7 +117,9 @@ The module_system element has following subelements:
 <cmd_path lang=""></cmd_path>
  Path to executable of module system
 
-modules
- List of commands to be executed for a specified combination of compiler and mpi library
+<modules compiler="" mpilib=""></modules>
+ List of *command* to be executed for a specified combination of compiler and mpi library
 
-command
+<command name="" compiler="" mpilib=""></command>
+ Value for *name* is a module system command, *compiler* and *mpilib* are optional
+
