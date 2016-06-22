@@ -6,8 +6,13 @@ environment for a CIME-based model is in cime/cime_config/<model>/machines/confi
 Data Structure and field definitions
 Machine
 
-* DESC, Short machine description
-* NODENAME_REGEX, regex for auto-detect that you're on this machine
+* DESC, 
+  Short machine description
+
+* NODENAME_REGEX, 
+  regex for auto-detect that you're on this machine
+
+
 * TESTS, preferred test suite to run on this machine, e.g. acme_developer
 * OS, Operating system, accepted values are LINUX,Darwin,CNL,AIX,BGL,BGP
 * COMPILERS, Comma separated list of supported compiler(s) for machine, valid values are intel,ibm,pgi,pathscale,gnu,cray,nag. Default compiler is first in list.
@@ -22,12 +27,14 @@ Machine
 * DOUT_L_MSROOT, complete path to a long term archiving directory
 * CCSM_BASELINE, where the cesm testing scripts write and read baseline results
 * CCSM_CPRNC, path to the cprnc tool used to compare netcdf history files in testing
+* BATCH_SYSTEM
 * BATCHQUERY
 * BATCHSUBMIT
 * BATCHREDIRECT
-* SUPPORTED_BY
-* GMAKE_J
-* MAX_TASKS_PER_NODE
+* SUPPORTED_BY, machine point of contact
+* GMAKE_J, number of threads just 
+* MAX_TASKS_PER_NODE, how much can be oversubscribed 
+* PES_PER_NODE, physical cores
 * batch_system
 * mpirun
 * module_system, definition of module system and list of modules to be loaded depending on compiler and mpi library 
