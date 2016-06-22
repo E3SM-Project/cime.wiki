@@ -11,8 +11,8 @@ Definition for elements in *config_machines.xml*.
 <config_machines></config_machines>
   List of *machine* definitions
 
-<machine MACH="">
- Machine definition, *MACH* specifies the machine name
+<machine MACH=""></machine>
+ Machine definition, *MACH* specifies the machine name, see section **Machine** http://#machine
 
 
 
