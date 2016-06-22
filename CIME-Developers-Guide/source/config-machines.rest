@@ -93,13 +93,20 @@ environment_variables
 
 
 Batch System
+------------
+
 queues
+ need definition
 walltimes
+ need definition
 
 MPI Run
+-------
 
 executable
+ need definition
 arguments
+ need definition
 
 Module System
 -------------
@@ -123,3 +130,12 @@ The module_system element has following subelements:
 <command name="" compiler="" mpilib=""></command>
  Value for *name* is a module system command, *compiler* and *mpilib* are optional
 
+Environment Variable
+--------------------
+ Section to define environment variables if required. 
+
+<environment_variables compiler="" mpilib=""></environment_variables>
+ List of *env* to be set for a specified combination of compiler and mpi library. *compiler* and *mpilib* are optional.
+
+<env name=""></env>
+  Name and value of environment variable  
