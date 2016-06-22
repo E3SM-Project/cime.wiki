@@ -1,15 +1,26 @@
 All information about the software available on a machine and how to set up the
-environment for a CIME-based model is in cime/cime_config/<model>/machines/config_machines.xml
+environment for a CIME-based model is in *cime/cime_config/<model>/machines/config_machines.xml*
 
 
 
 Data structure and field definitions
 ====================================
 
+Definition for elements in *config_machines.xml*. 
+
+<config_machines></config_machines>
+  List of *machine* definitions
+
+<machine MACH="">
+ Machine definition, *MACH* specifies the machine name
+
+
+
 
 Machine
 -------------------------------
 
+The following are simple xml elements in the form of *<name>value</name>* where name is:
 
 DESC
   Short machine description
@@ -78,6 +89,10 @@ MAX_TASKS_PER_NODE
 PES_PER_NODE
  physical cores
 
+
+The following are nested xml elements in the form of *<name attribute='attribute_value'>value</name>* , see sections below for detailed descriptions:
+
+
 batch_system
 
 mpirun
@@ -132,7 +147,8 @@ The module_system element has following subelements:
 
 Environment Variable
 --------------------
- Section to define environment variables if required. 
+
+Section to define environment variables if required. 
 
 <environment_variables compiler="" mpilib=""></environment_variables>
  List of *env* to be set for a specified combination of compiler and mpi library. *compiler* and *mpilib* are optional.
