@@ -12,7 +12,7 @@ Definition for elements in *config_machines.xml*.
   List of *machine* definitions
 
 <machine MACH=""></machine>
- Machine definition, *MACH* specifies the machine name, see section **Machine** http://#machine
+ Machine definition, *MACH* specifies the machine name, see section **Machine** 
 
 
 
