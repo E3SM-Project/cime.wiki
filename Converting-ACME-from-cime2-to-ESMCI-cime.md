@@ -12,10 +12,14 @@ This is on the general ESMCI wiki so everyone can review and spot potential prob
 
 1. Edit cime_config/acme/machines/config_files.xml to use one file for the active components for COMPSETS_SPEC_FILE, PES_SPEC_FILE.
 
+1. Remove any tests using pop or cice because we don't want to upgrade those components to CIME5.
+
+
 1. In each active component, "git mv" the currently unused "cimetest" directory to "cime_config".
     1.  In the new cime_config, create a directory called "testdefs"
     1.  git mv the existing teslist_ _model_.xml, ExpectedTestFails.xml and "testmods_dirs" to the "testdefs" subdir.
-    1.  Seed cime_config with config_compsets.xml, config_component.xml and config_pes.xml from cesm1.5beta6
+    1.  Seed cime_config with config_compsets.xml, config_component.xml and config_pes.xml from cesm1.5beta6  OR
+    1.  Convert content of current config_compsets.xml to new config_compsets.xml, config_component.xml
     1.  Issue a PR for the above for each model.   Ask spokes to check content of new config_component.xml and config_compsets.xml
 
 1.  Test upgrades can now start
