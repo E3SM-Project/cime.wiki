@@ -60,4 +60,9 @@ The following all takes place on a single branch.
 
 1. Break the pe_layouts up in to separate files in config_cime directories.
 
+## Features to re-implement
+
+The following features were not merged from ACME to ESMCI cime and need to be reimplemented:
+
+1. "Convenient way to run OpenACC from create_newcase".  advice:  use "--compiler" to set the compiler on titan.  Implement "CAM_TARGET" using CAM_CONFIG_OPTS or an additional CPPDEF in config_compilers.
 
