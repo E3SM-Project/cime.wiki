@@ -14,6 +14,7 @@ This is on the general ESMCI wiki so everyone can review and spot potential prob
 
 1. Remove any tests using pop or cice because we don't want to upgrade those components to CIME5.
 
+1. Move ACME/cime/scripts-acme/pointclm to ACME/components/clm/tools/shared/PTCLM
 
 1. In each active component, "git mv" the currently unused "cimetest" directory to "cime_config".
     1.  In the new cime_config, create a directory called "testdefs"
@@ -65,4 +66,6 @@ The following all takes place on a single branch.
 The following features were not merged from ACME to ESMCI cime and need to be reimplemented:
 
 1. "Convenient way to run OpenACC from create_newcase".  advice:  use "--compiler" to set the compiler on titan.  Implement "CAM_TARGET" using CAM_CONFIG_OPTS or an additional CPPDEF in config_compilers.
+
+1. Module loading/unloading hacks.  Was needed on NERSC machines.  Mods to ModuleLoader.pm.
 
