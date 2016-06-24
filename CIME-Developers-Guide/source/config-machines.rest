@@ -71,6 +71,7 @@ CCSM_CPRNC
  path to the cprnc tool used to compare netcdf history files in testing
 
 BATCH_SYSTEM
+ name of batch system, e.g. slurm
 
 BATCHQUERY
 
