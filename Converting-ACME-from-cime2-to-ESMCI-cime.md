@@ -6,7 +6,7 @@ This is on the general ESMCI wiki so everyone can review and spot potential prob
 
 1. Do one last merge from ACME/cime to ESMCI/cime  (in progress)
 
-1. Freeze development in ESMCI/cime as much as possible (will still need pe-layout and mapping updates for ongoing v1 work).
+1. Freeze development in ACME/cime as much as possible (will still need pe-layout and mapping updates for ongoing v1 work).
 
 1. Verify that cime_config/acme/machines/config_grids.xml has needed low-res grids for testing ACME cases (ne30_ne30 and ne30_oEC30
 
@@ -48,8 +48,6 @@ The following all takes place on a single branch.
 1. Try an F-case
 
 1. Try a low-res WCYCLE case
-
-1. If all working, add remaining grids for high res and MPAS cases (if not done already).
 
 1. Get acme_developer and acme_integration to pass (at same level as with old CIME)
 
