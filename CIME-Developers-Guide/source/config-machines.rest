@@ -93,8 +93,6 @@ PES_PER_NODE
 The following are nested xml elements in the form of *<name attribute='attribute_value'>value</name>* , see sections below for detailed descriptions:
 
 
-batch_system
-
 mpirun
 
 module_system
@@ -104,16 +102,6 @@ environment_variables
  list of environment variables depending on compiler and mpi library, see section **Environment Variable**
 
 
-
-
-
-Batch System
-------------
-
-queues
- need definition
-walltimes
- need definition
 
 MPI Run
 -------
