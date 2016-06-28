@@ -5,9 +5,10 @@ XML files that start with "env" are created for each case and can be changed in 
 with a case.
 
 In cime/cime_config:
+
 config_headers.xml - Banners that are placed at the beginning of the case "env" files.  This file is shared between all models that use CIME.
 
-In cime/cime_config/<MODEL>.  The content of these files can be different for each model.
+In cime/cime_config/"MODEL".  The content of these files can be different for each model.
 
 `config_files.xml <config-files>`_
 
