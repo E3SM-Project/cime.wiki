@@ -12,4 +12,6 @@ In cime/cime_config/"MODEL".  The content of these files can be different for ea
 
 `config_files.xml <config-files>`_
 
+`config_grids.xml <config-grids>`_
+
 `config_machines.xml <config-machines>`_
