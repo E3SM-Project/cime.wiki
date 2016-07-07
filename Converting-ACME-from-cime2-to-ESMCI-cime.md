@@ -4,17 +4,15 @@ This is on the general ESMCI wiki so everyone can review and spot potential prob
 
 ## Prior to doing the upgrade, work with ESMCI/cime standalone.
 
-1. Do one last merge from ACME/cime to ESMCI/cime  (in progress)
+1. Do one last merge from ACME/cime to ESMCI/cime  (Need to do one more)
 
 1. Freeze development in ACME/cime as much as possible (will still need pe-layout and mapping updates for ongoing v1 work).
 
-1. Verify that cime_config/acme/machines/config_grids.xml has needed low-res grids for testing ACME cases (ne30_ne30 and ne30_oEC30
-
-1. Edit cime_config/acme/machines/config_files.xml to use one file for the active components for COMPSETS_SPEC_FILE, PES_SPEC_FILE.
+1. Verify that cime_config/acme/machines/config_grids.xml has needed low-res grids for testing ACME cases (ne30_ne30 and ne30_oEC30   DONE
 
 1. Remove any tests using pop or cice because we don't want to upgrade those components to CIME5.
 
-1. Move ACME/cime/scripts-acme/pointclm to ACME/components/clm/tools/shared/PTCLM
+1. Move ACME/cime/scripts-acme/pointclm to ACME/components/clm/tools/shared/PTCLM   DONE
 
 1. In each active component, "git mv" the currently unused "cimetest" directory to "cime_config".
     1.  In the new cime_config, create a directory called "testdefs"
