@@ -21,7 +21,7 @@ This is on the general ESMCI wiki so everyone can review and spot potential prob
     1.  Seed initial version of component specific config_pes.xml with cesm1_5_beta06 version.
     1.  Issue a PR for the above for each model.   Ask spokes to check content of new config_component.xml and config_compsets.xml
 
-1. Test upgrades can now start
+1. Test upgrades can now start.  See Issue #228 for updates and discussion.
 
 1. Machine POC's check that module/soft behavior is the same from the new config_machiens.xml using CIME standalone and A,X cases.
 
