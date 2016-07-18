@@ -56,11 +56,12 @@ The following all takes place on a single branch.
 
 1. Add any pe layouts, compsets or configurations missed during PR testing.
 
-## Features to re-implement
-
+1. Re-implement omitted features.
 The following features were not merged from ACME to ESMCI cime and need to be reimplemented:
 
-1. "Convenient way to run OpenACC from create_newcase".  advice:  use "--compiler" to set the compiler on titan.  Implement "CAM_TARGET" using CAM_CONFIG_OPTS or an additional CPPDEF in config_compilers.
+    1. "Convenient way to run OpenACC from create_newcase".  advice:  use "--compiler" to set the compiler on titan.  Implement "CAM_TARGET" using CAM_CONFIG_OPTS or an additional CPPDEF in config_compilers.
 
-1. Module loading/unloading hacks.  Was needed on NERSC machines.  Mods to ModuleLoader.pm.
+    1. Module loading/unloading hacks.  Was needed on NERSC machines.  Mods to ModuleLoader.pm.
+
+    1. ACME timing provenance.  Make sure CIME creates/stores all needed data.
 
