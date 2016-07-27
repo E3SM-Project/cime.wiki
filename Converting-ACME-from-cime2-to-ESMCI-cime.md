@@ -2,23 +2,19 @@ This is on the general ESMCI wiki so everyone can review and spot potential prob
 
 # Guide for converting ACME from cime2 to the latest ESMCI cime
 
-## Prior to doing the upgrade, work with ESMCI/cime standalone and ACME source.
-
-1. Do one last merge from ACME/cime to ESMCI/cime  (Dev up to 6-3 merged in PR #217; Need to do one more)
-
-1. Freeze development in ACME/cime as much as possible (will still need pe-layout and mapping/grid updates for ongoing v1 work).
+## Prior to doing the upgrade, work with ESMCI/cime standalone and ACME source.  The following can be done in any order
 
 1. Create tool for converting ACME/cime/scripts/Tools/config_grid.xml to ESCMI/cime/cime_config/acme/config_grid.xml and apply tool.  DONE
+
+1. Create tool for converting ACME/cime/machines-acme/config_pes.xml to ESMCI/cime/cime_config/acme/allactive/config_pes.xml  DONE
 
 1. Remove any tests using pop or cice because we don't want to upgrade those components to CIME5.
 
 1. Move ACME/cime/scripts-acme/pointclm to ACME/components/clm/tools/shared/PTCLM   DONE
 
-1. In each active component, "git mv" the currently unused "cimetest" directory to "cime_config".
-    1.  In the new cime_config, create a directory called "testdefs"
-    1.  git mv the existing teslist_ _model_.xml, ExpectedTestFails.xml and "testmods_dirs" to the "testdefs" subdir.
+1. In each active component, create a cime_config directory
+    1.  git mv cimetests to cime_config/testdefs"
     1.  Seed cime_config with config_compsets.xml, config_component.xml from conversion done by Mariana using the May 22 version of the combined ACME cime2 config_compsets.xml. 
-    1.  Seed initial version of component specific config_pes.xml with cesm1_5_beta06 version.
     1.  Issue a PR for the above for each model.   Ask spokes to check content of new config_component.xml and config_compsets.xml
 
 1. Test upgrades can now start.  See Issue #228 for updates and discussion.
@@ -26,6 +22,10 @@ This is on the general ESMCI wiki so everyone can review and spot potential prob
 1. Machine POC's check that module/soft behavior is the same from the new config_machiens.xml using CIME standalone and A,X cases.
 
 ## Doing the upgrade
+1. After the next alpha tag, freeze all development in ACME/cime.
+
+1. Do one last merge from ACME/cime to ESMCI/cime  (Dev up to 6-3 merged in PR #217; Need to do one more)
+
 The following all takes place on a single branch.
 
 1. Replace the existing subtree with the latest ESMCI CIME
@@ -42,6 +42,10 @@ The following all takes place on a single branch.
 
 1. Try an F-case
 
+1. Try a G-case
+
+1.  Try a D-case
+
 1. Try to run a low-res WCYCLE case
 
 1. Try to compile a high-res WCYCLE case.
@@ -49,6 +53,8 @@ The following all takes place on a single branch.
 1. Get acme_developer and acme_integration to pass (at same level as with old CIME)
 
 1. Use config_grids.xml conversion tool one more time on latest ACME/cime/scripts/Tools/config_grids.xml file.
+
+1. Use config_pes.xml conversion tool one more time on latest ACME/cime/machines-acme/config_pes.xml file
 
 1. Issue PR.
 
