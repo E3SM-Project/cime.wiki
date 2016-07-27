@@ -1,4 +1,4 @@
-* Wiki pages can be edited either on the github wiki page or via a cloned repository   https://github.com/ESMCI/cime.wiki.git
+* Wiki pages can be edited either on the github wiki page or via a cloned repository   https://github.com/ACME-Climate/cime.wiki.git
 * For User or Developer documentation:  
 
   * When creating a new page, be sure to select `reStructuredText` from the `Edit mode:` dropdown

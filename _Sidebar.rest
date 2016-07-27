@@ -1,9 +1,9 @@
-`Home <https://github.com/ESMCI/cime/wiki>`_
+`Home <https://github.com/ACME-Climate/cime/wiki>`_
 
-`CIME User's Guide <https://github.com/ESMCI/cime/wiki/CIME-Users-Guide>`_
+`CIME User's Guide <https://github.com/ACME-Climate/cime/wiki/CIME-Users-Guide>`_
 
-`CIME Developer's Guide <https://github.com/ESMCI/cime/wiki/CIME-Developers-Guide>`_
+`CIME Developer's Guide <https://github.com/ACME-Climate/cime/wiki/CIME-Developers-Guide>`_
 
 `Converting ACME to CIME4 <Converting-ACME-from-cime2-to-ESMCI-cime>`_
 
-`Editing this Wiki <https://github.com/ESMCI/cime/wiki/Editing-this-Wiki>`_
+`Editing this Wiki <https://github.com/ACME-Climate/cime/wiki/Editing-this-Wiki>`_
