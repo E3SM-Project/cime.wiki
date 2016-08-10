@@ -18,7 +18,8 @@
     1.  Issue a PR for the above for each model.   Ask spokes to check content of new config_component.xml and config_compsets.xml
     1.  Update contents of cime_config during the test merge.
 
-1. Test upgrades can now start.  See Issue #228 for updates and discussion.
+1. Perform test upgrades.  See Issue #228 for updates and discussion.  - Assigned to Jacob
+    1. Make PRs to update CIME as necessary for ACME to work.
 
 1. Port remaining officially-supported machines.
     1.  Mira/Cetus - DONE
@@ -26,9 +27,7 @@
     1.  Titan, including Openacc support -  Assigned to Wilke
     1.  Eos - Assigned to Sarich
 
-1. POC's for unsupported machines start porting.  TASKS HAVE BEEN ASSIGNED
-
-1. Perform test merge.  Make PRs for missing pieces.  - Assigned to Jacob.
+1. POC's for unsupported machines start porting.  TASKS HAVE BEEN ASSIGNED to ACME POCs
 
 1. Fix HOMME testing functionality - Assinged to Foucar
 
