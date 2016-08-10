@@ -28,15 +28,15 @@
 
 1. POC's for unsupported machines start porting.  TASKS HAVE BEEN ASSIGNED
 
-1. Perform test merge  - Assigned to Jacob.
+1. Perform test merge.  Make PRs for missing pieces.  - Assigned to Jacob.
 
-1. Fix HOME testing functionality - Assinged to Foucar
+1. Fix HOMME testing functionality - Assinged to Foucar
 
 1. Fix SAVE_TIMING functionality - Assigned to Foucar.
 
 ## Doing the upgrade
 
-Everything needed to for ACME to work with ESCMI CIME should already be in CIME.  The only changes will be to switch out the subtree and do the final changes in the components.
+Everything needed for ACME to work with ESCMI CIME should already be in CIME when the merge starts.  The only changes will be to switch out the subtree and do the final changes in the components.
 
 1. After an alpha tag, freeze all development in ACME/cime.
 
